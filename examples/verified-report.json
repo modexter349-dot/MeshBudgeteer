@@ -1,0 +1,82 @@
+{
+  "before": {
+    "file_size_bytes": 213340,
+    "mesh_objects": 1,
+    "triangles": 2976,
+    "vertices": 6048,
+    "mesh_details": [
+      {
+        "name": "Test sphere",
+        "vertices": 6048,
+        "triangles": 2976,
+        "materials": 1
+      }
+    ],
+    "textures": [
+      {
+        "name": "Checker",
+        "width": 128,
+        "height": 64,
+        "source": "FILE",
+        "pixels": 8192
+      }
+    ],
+    "texture_count": 1,
+    "texture_pixels": 8192,
+    "optimization_blockers": [],
+    "source": "examples/sphere.glb",
+    "external_resource_bytes": 0,
+    "total_input_bytes": 213340
+  },
+  "after": {
+    "file_size_bytes": 108656,
+    "mesh_objects": 1,
+    "triangles": 1488,
+    "vertices": 3060,
+    "mesh_details": [
+      {
+        "name": "Test sphere",
+        "vertices": 3060,
+        "triangles": 1488,
+        "materials": 1
+      }
+    ],
+    "textures": [
+      {
+        "name": "Checker",
+        "width": 64,
+        "height": 32,
+        "source": "FILE",
+        "pixels": 2048
+      }
+    ],
+    "texture_count": 1,
+    "texture_pixels": 2048,
+    "optimization_blockers": []
+  },
+  "settings": {
+    "mesh_ratio": 0.5,
+    "texture_size": 64
+  },
+  "mesh_objects_decimated": 1,
+  "textures_resized": [
+    {
+      "name": "Checker",
+      "from": [
+        128,
+        64
+      ],
+      "to": [
+        64,
+        32
+      ]
+    }
+  ],
+  "blender_version": "4.3.2",
+  "notes": [
+    "Triangle and vertex counts are measured after reimport; UV seams may split vertices. The requested triangle ratio is approximate.",
+    "File size may increase due to format conversion or re-encoding. Check visual quality before shipping.",
+    "Static mesh assets only. The original source is not saved or modified."
+  ],
+  "output": "examples/sphere-optimized.glb"
+}
